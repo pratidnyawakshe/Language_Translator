@@ -2,22 +2,33 @@
 
 ### Your Smart Language Translation Assistant
 
-LINGUA AI is an AI-powered language translation application developed using Python and Streamlit. It provides a simple, interactive, and user-friendly interface for translating text between supported languages using offline translation models.
+LINGUA AI is a Python-based language translation application built using Streamlit and Argos Translate. It provides a modern, user-friendly interface for translating text between supported languages using offline translation models.
 
 ## 🚀 Live Demo
 
-**[OPEN LINGUA AI – LIVE DEMO](https://languagetranslator-r4el7qhf2vmrw6hvrpowhp.streamlit.app/)**
+### [🌐 OPEN LINGUA AI – LIVE DEMO](https://languagetranslator-esvvu75t36whxe7uq3um6m.streamlit.app/)
+
+Try the application directly in your browser!
 
 ## ✨ Features
 
 - 🌍 **Multi-Language Translation** – Translate text between supported languages.
-- 🔤 **English to Hindi Translation** – Translate English text into Hindi.
-- 📝 **English to Bengali Translation** – Translate English text into Bengali.
-- 🔄 **Language Swap** – Easily swap source and target languages.
-- ⚡ **Offline Translation Engine** – Uses Argos Translate models for translation.
+- 🇮🇳 **Hindi Translation** – Translate English text into Hindi.
+- 🇧🇩 **Bengali Translation** – Translate English text into Bengali.
+- 🔄 **Language Swap** – Easily switch source and target languages.
+- ⚡ **Offline Translation Engine** – Uses Argos Translate models.
 - 📚 **Translation History** – Keep track of previous translations during the app session.
-- 🎨 **Modern User Interface** – Attractive dark-themed interface with a custom background.
-- 🖥️ **Interactive Streamlit Application** – Easy-to-use web interface.
+- 🎨 **Modern UI** – Attractive dark-themed interface with a custom background.
+- 🖥️ **Interactive Web Application** – Simple and easy-to-use interface.
+
+## 🌐 Supported Languages
+
+| Source Language | Target Language |
+|---|---|
+| English | Hindi |
+| English | Bengali |
+
+*More languages can be added in future updates.*
 
 ## 🛠️ Technologies Used
 
@@ -27,16 +38,8 @@ LINGUA AI is an AI-powered language translation application developed using Pyth
 | Streamlit | Web application framework |
 | Argos Translate | Offline translation engine |
 | PyTorch | Machine learning model support |
-| HTML & CSS | Interface styling |
-
-## 🌐 Supported Languages
-
-| Source Language | Target Language |
-|---|---|
-| English | Hindi |
-| English | Bengali |
-
-*Additional language support may be added in future updates.*
+| HTML | Interface structure |
+| CSS | Custom styling |
 
 ## 📂 Project Structure
 
@@ -55,6 +58,8 @@ Language_Translator/
 ```
 
 ## ⚙️ Installation and Setup
+
+Follow these steps to run LINGUA AI locally.
 
 ### 1. Clone the Repository
 
@@ -76,7 +81,7 @@ python -m venv .venv
 
 ### 4. Activate the Virtual Environment
 
-**Windows:**
+For Windows:
 
 ```bash
 .venv\Scripts\activate
@@ -94,7 +99,7 @@ python -m pip install -r requirements.txt
 python -m streamlit run app.py
 ```
 
-The application will open in your browser at:
+The application will open in your browser:
 
 ```text
 http://localhost:8501
@@ -102,39 +107,42 @@ http://localhost:8501
 
 ## 🧠 How It Works
 
-1. Launch the LINGUA AI application.
+1. Open the LINGUA AI application.
 2. Select the source language.
 3. Select the target language.
 4. Enter the text you want to translate.
 5. Click the Translate button.
-6. View the translated output.
-7. Use the swap option to change the language direction.
+6. View the translated result.
+7. Use the swap option to change the translation direction.
 
 ## 🎯 Project Objective
 
-The objective of this project is to develop a simple and accessible language translation tool using Python and machine learning-based translation technology.
+The main objective of this project is to develop an accessible language translation tool using Python and machine learning-based translation technology.
 
-LINGUA AI demonstrates the practical application of Python programming, natural language processing, offline translation models, and Streamlit web development.
+This project demonstrates practical knowledge of Python programming, Natural Language Processing (NLP), offline translation models, and web application development using Streamlit.
 
 ## 🔮 Future Enhancements
 
 - Add more Indian and international languages.
-- Support voice input and speech output.
+- Implement voice input and speech output.
 - Add text-to-speech functionality.
 - Improve translation accuracy.
 - Add translation export and download options.
-- Introduce multilingual translation support.
+- Introduce additional multilingual translation support.
 
 ## 👩‍💻 Developer
 
 **PRATIDNYA WAKSHE**
 
-Developed as part of the **CodeAlpha Internship – Task 1: Language Translation Tool**.
+**Internship:** CodeAlpha Internship
+
+**Project:** Task 1 – Language Translation Tool
 
 ## ⭐ Support
 
-If you find this project useful, consider giving this repository a ⭐ on GitHub!
+If you find this project useful, please consider giving the repository a ⭐ on GitHub!
 
 ---
 
-**LINGUA AI – Breaking Language Barriers with Technology.** 🌐
+### 🌐 LINGUA AI
+**Breaking Language Barriers with Technology.**
