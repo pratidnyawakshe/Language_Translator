@@ -5,8 +5,9 @@ from pathlib import Path
 
 from config import APP_NAME, APP_TAGLINE, LANGUAGES
 from translator import translate_text
+from install_languages import setup_languages
 
-
+setup_languages()
 # --------------------------------------------------
 # PAGE CONFIGURATION
 # --------------------------------------------------
