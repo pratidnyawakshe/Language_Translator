@@ -2,6 +2,10 @@
 
 **Break Language Barriers. Connect the World.**
 
+## 🚀 Live Demo
+
+**[OPEN LINGUA AI – LIVE DEMO](https://languagetranslator-r4el7qhf2vmrw6hvrpowhp.streamlit.app/)**
+
 LINGUA AI is a multilingual language translation application developed using Python and Streamlit. It allows users to translate text between multiple languages through a simple, interactive, and attractive web interface.
 
 ## 🚀 Features
@@ -10,6 +14,7 @@ LINGUA AI is a multilingual language translation application developed using Pyt
 - 🔄 Source and target language selection.
 - ⚡ Instant text translation.
 - 🔁 Swap source and target languages.
+- 📋 Easy translation workflow.
 - 📚 Translation history.
 - 🎨 Modern futuristic user interface.
 - 🌌 Custom technology-themed background.
