@@ -1,34 +1,42 @@
-# 🌐 LINGUA AI – Language Translation Tool
+# 🌐 LINGUA AI – Smart Language Translation Tool
 
-**Break Language Barriers. Connect the World.**
+### Your Smart Language Translation Assistant
+
+LINGUA AI is an AI-powered language translation application developed using Python and Streamlit. It provides a simple, interactive, and user-friendly interface for translating text between supported languages using offline translation models.
 
 ## 🚀 Live Demo
 
 **[OPEN LINGUA AI – LIVE DEMO](https://languagetranslator-r4el7qhf2vmrw6hvrpowhp.streamlit.app/)**
 
-LINGUA AI is a multilingual language translation application developed using Python and Streamlit. It allows users to translate text between multiple languages through a simple, interactive, and attractive web interface.
+## ✨ Features
 
-## 🚀 Features
-
-- 🌍 Support for multiple languages.
-- 🔄 Source and target language selection.
-- ⚡ Instant text translation.
-- 🔁 Swap source and target languages.
-- 📋 Easy translation workflow.
-- 📚 Translation history.
-- 🎨 Modern futuristic user interface.
-- 🌌 Custom technology-themed background.
-- 🛡️ Error handling and alternative translation service.
+- 🌍 **Multi-Language Translation** – Translate text between supported languages.
+- 🔤 **English to Hindi Translation** – Translate English text into Hindi.
+- 📝 **English to Bengali Translation** – Translate English text into Bengali.
+- 🔄 **Language Swap** – Easily swap source and target languages.
+- ⚡ **Offline Translation Engine** – Uses Argos Translate models for translation.
+- 📚 **Translation History** – Keep track of previous translations during the app session.
+- 🎨 **Modern User Interface** – Attractive dark-themed interface with a custom background.
+- 🖥️ **Interactive Streamlit Application** – Easy-to-use web interface.
 
 ## 🛠️ Technologies Used
 
-- Python
-- Streamlit
-- Deep Translator
-- Google Translate service
-- MyMemory Translation API
-- Requests
-- HTML and CSS
+| Technology | Purpose |
+|---|---|
+| Python | Core programming language |
+| Streamlit | Web application framework |
+| Argos Translate | Offline translation engine |
+| PyTorch | Machine learning model support |
+| HTML & CSS | Interface styling |
+
+## 🌐 Supported Languages
+
+| Source Language | Target Language |
+|---|---|
+| English | Hindi |
+| English | Bengali |
+
+*Additional language support may be added in future updates.*
 
 ## 📂 Project Structure
 
@@ -41,97 +49,92 @@ Language_Translator/
 ├── app.py
 ├── translator.py
 ├── config.py
+├── install_languages.py
 ├── requirements.txt
 └── README.md
 ```
 
-## 💻 Installation and Setup
+## ⚙️ Installation and Setup
 
-### 1. Clone the repository
+### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/aadityachavan976-cpu/Language_Translator.git
 ```
 
-### 2. Open the project folder
+### 2. Navigate to the Project Folder
 
 ```bash
 cd Language_Translator
 ```
 
-### 3. Create a virtual environment
+### 3. Create a Virtual Environment
 
 ```bash
 python -m venv .venv
 ```
 
-### 4. Activate the environment
+### 4. Activate the Virtual Environment
 
-Windows PowerShell:
-
-```powershell
-.\.venv\Scripts\Activate.ps1
-```
-
-### 5. Install dependencies
+**Windows:**
 
 ```bash
-pip install -r requirements.txt
+.venv\Scripts\activate
 ```
 
-### 6. Run the application
+### 5. Install Dependencies
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+### 6. Run the Application
 
 ```bash
 python -m streamlit run app.py
 ```
 
-The application will open in your web browser.
+The application will open in your browser at:
 
-## 🌍 Supported Languages
+```text
+http://localhost:8501
+```
 
-LINGUA AI supports multiple languages, including:
+## 🧠 How It Works
 
-- English
-- Hindi
-- Marathi
-- Telugu
-- Tamil
-- Bengali
-- Gujarati
-- Kannada
-- Malayalam
-- Punjabi
-- Urdu
-- French
-- German
-- Spanish
-- Italian
-- Japanese
-- Chinese
-- Korean
-- Arabic
-- Russian
-- Portuguese
-- And more.
-
-## ⚙️ Translation Services
-
-The application uses Google Translate through Deep Translator as its primary translation service and MyMemory as a fallback.
-
-**Note:** Translation services require an internet connection and may enforce usage limits or become temporarily unavailable.
+1. Launch the LINGUA AI application.
+2. Select the source language.
+3. Select the target language.
+4. Enter the text you want to translate.
+5. Click the Translate button.
+6. View the translated output.
+7. Use the swap option to change the language direction.
 
 ## 🎯 Project Objective
 
-This project was developed as part of the **CodeAlpha Artificial Intelligence Internship – Task 1: Language Translation Tool**.
+The objective of this project is to develop a simple and accessible language translation tool using Python and machine learning-based translation technology.
 
-The objective is to demonstrate practical Python development, API integration, multilingual translation, and interactive web application development.
+LINGUA AI demonstrates the practical application of Python programming, natural language processing, offline translation models, and Streamlit web development.
+
+## 🔮 Future Enhancements
+
+- Add more Indian and international languages.
+- Support voice input and speech output.
+- Add text-to-speech functionality.
+- Improve translation accuracy.
+- Add translation export and download options.
+- Introduce multilingual translation support.
 
 ## 👩‍💻 Developer
 
 **PRATIDNYA WAKSHE**
 
-Developed with ❤️ using Python and Streamlit.
+Developed as part of the **CodeAlpha Internship – Task 1: Language Translation Tool**.
+
+## ⭐ Support
+
+If you find this project useful, consider giving this repository a ⭐ on GitHub!
 
 ---
 
-⭐ If you like this project, consider giving the repository a star!
+**LINGUA AI – Breaking Language Barriers with Technology.** 🌐
